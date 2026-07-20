@@ -1,0 +1,10 @@
+-- 课程表：存储教学管理中的课程基础信息
+CREATE TABLE IF NOT EXISTS edu_course (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '课程ID',
+    course_name VARCHAR(100) NOT NULL COMMENT '课程名称',
+    course_days INT NOT NULL COMMENT '课程天数',
+    feishu_material_path VARCHAR(500) NOT NULL COMMENT '飞书资料路径',
+    status TINYINT NOT NULL DEFAULT 1 COMMENT '状态，1启用，0禁用',
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+    updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新时间'
+) COMMENT='课程表';

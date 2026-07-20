@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_data_analysis_permission.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_homework_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_interview_question_bank.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_interview_review_permission.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_interview_review_task.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_knowledge_document_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_log_analysis_permission.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_media_agent_draft_tables.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_media_agent_permission.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_mock_interview_session.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_order_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_payment_channel_order.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_payment_order_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_product_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_schedule_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_ai_chat.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_daily_moment.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_daily_moment_admin_menu.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_daily_moment_permission.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_homework_permission.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_management_permission.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_permission_template_binding_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_permission_template_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_student_portal_permission.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_system_config_permissions.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_teacher_schedule_management.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/add_upload_permission.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_class_add_campus_id.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_class_schedule_add_teacher_id.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_class_schedule_support_non_class_records.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_interview_question_source_add_answer_analysis.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_interview_review_task_add_question_status.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_interview_review_task_add_resume.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_order_add_class_id.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_order_add_phone.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_permission_api_rule.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_permission_tree.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_product_add_study_mode.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_student_add_phone.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/alter_sys_user_add_union_id.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/init.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/apps/Qiming-IntelliLearn-Admin/src/main/resources/sql/init_permission_data.sql" dialect="GenericSQL" />
+  </component>
+</project>

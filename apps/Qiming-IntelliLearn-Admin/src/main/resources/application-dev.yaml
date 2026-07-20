@@ -1,0 +1,79 @@
+server:
+  servlet:
+    context-path: /qiming-intellilearn-admin
+
+debug: false
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    baseline-version: 0
+    baseline-description: adopt-existing-schema-before-flyway
+    encoding: UTF-8
+
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST}
+      port: 6379
+      password: ${SPRING_DATA_REDIS_PASSWORD:}
+      database: 1
+      timeout: 5000ms
+
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+          max-wait: 2000ms
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    path: /swagger-ui.html
+
+qiming-intellilearn:
+  cors:
+    allowed-origins:
+      - http://localhost:5173
+      - http://127.0.0.1:5173
+      - http://localhost:5174
+      - http://127.0.0.1:5174
+  feishu:
+    redirect-uri: ${QIMING_INTELLILEARN_FEISHU_REDIRECT_URI:http://localhost:5173/feishu/callback}
+  yeepay:
+    parent-merchant-no: ${QIMING_INTELLILEARN_YEEPAY_PARENT_MERCHANT_NO}
+    merchant-no: ${QIMING_INTELLILEARN_YEEPAY_MERCHANT_NO}
+    fund-process-type: ${QIMING_INTELLILEARN_YEEPAY_FUND_PROCESS_TYPE:REAL_TIME}
+    memo-prefix: ${QIMING_INTELLILEARN_YEEPAY_MEMO_PREFIX:student-order}
+  volcengine:
+    tls:
+      endpoint: https://tls-cn-shanghai.volces.com
+      region: cn-shanghai
+      access-key-id: ${VOLCENGINE_ACCESS_KEY_ID}
+      access-key-secret: ${VOLCENGINE_ACCESS_KEY_SECRET}
+
+logging:
+  level:
+    root: INFO
+    cn.qiming.intellilearn: INFO
+    org.mybatis: WARN
+    java.sql: WARN
+    org.springframework: INFO
+
+volcengine:
+  tos:
+    endpoint: tos-cn-beijing.volces.com
+    region: cn-beijing
+    bucketName: nexzir
+    access-key: ${TOS_ACCESS_KEY:}
+    secret-key: ${TOS_SECRET_KEY:}

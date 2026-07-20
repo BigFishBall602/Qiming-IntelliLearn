@@ -1,0 +1,9 @@
+logs/
+.pids/
+.DS_Store
+.env.local
+*.local.env
+.m2/
+.uv-cache/
+**/node_modules/
+**/.venv/

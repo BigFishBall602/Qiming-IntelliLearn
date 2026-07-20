@@ -1,0 +1,70 @@
+server:
+  shutdown: graceful
+  servlet:
+    context-path: /qiming-intellilearn-admin
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      password: ${SPRING_DATA_REDIS_PASSWORD:}
+      database: ${SPRING_DATA_REDIS_DATABASE:0}
+      timeout: ${SPRING_DATA_REDIS_TIMEOUT:5000ms}
+
+      lettuce:
+        pool:
+          max-active: ${SPRING_DATA_REDIS_LETTUCE_POOL_MAX_ACTIVE:16}
+          max-idle: ${SPRING_DATA_REDIS_LETTUCE_POOL_MAX_IDLE:8}
+          min-idle: ${SPRING_DATA_REDIS_LETTUCE_POOL_MIN_IDLE:2}
+          max-wait: ${SPRING_DATA_REDIS_LETTUCE_POOL_MAX_WAIT:2000ms}
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+qiming-intellilearn:
+  cors:
+    allowed-origins: ${QIMING_INTELLILEARN_CORS_ALLOWED_ORIGINS:}
+  feishu:
+    redirect-uri: ${QIMING_INTELLILEARN_FEISHU_REDIRECT_URI}
+  yeepay:
+    parent-merchant-no: ${QIMING_INTELLILEARN_YEEPAY_PARENT_MERCHANT_NO}
+    merchant-no: ${QIMING_INTELLILEARN_YEEPAY_MERCHANT_NO}
+    fund-process-type: ${QIMING_INTELLILEARN_YEEPAY_FUND_PROCESS_TYPE:REAL_TIME}
+    memo-prefix: ${QIMING_INTELLILEARN_YEEPAY_MEMO_PREFIX:student-order}
+  volcengine:
+    tls:
+      endpoint: https://tls-cn-shanghai.ivolces.com
+      region: cn-shanghai
+      access-key-id: ${VOLCENGINE_ACCESS_KEY_ID}
+      access-key-secret: ${VOLCENGINE_ACCESS_KEY_SECRET}
+  python:
+    agent:
+      enabled: ${QIMING_INTELLILEARN_PYTHON_AGENT_ENABLED:true}
+      base-url: ${QIMING_INTELLILEARN_PYTHON_AGENT_BASE_URL:http://127.0.0.1:9000}
+      diagnose-path: ${QIMING_INTELLILEARN_PYTHON_AGENT_DIAGNOSE_PATH:/api/diagnose-log}
+      media-agent-topics-path: ${QIMING_INTELLILEARN_PYTHON_AGENT_MEDIA_AGENT_TOPICS_PATH:/api/media-agent/topics}
+      media-agent-topics-timeout-ms: ${QIMING_INTELLILEARN_PYTHON_AGENT_MEDIA_AGENT_TOPICS_TIMEOUT_MS:120000}
+      media-agent-text-draft-path: ${QIMING_INTELLILEARN_PYTHON_AGENT_MEDIA_AGENT_TEXT_DRAFT_PATH:/api/media-agent/drafts/generate-text}
+      media-agent-text-draft-timeout-ms: ${QIMING_INTELLILEARN_PYTHON_AGENT_MEDIA_AGENT_TEXT_DRAFT_TIMEOUT_MS:180000}
+      timeout-ms: ${QIMING_INTELLILEARN_PYTHON_AGENT_TIMEOUT_MS:60000}
+
+logging:
+  level:
+    cn.qiming.intellilearn: INFO
+    org.mybatis: WARN
+    java.sql: WARN
+
+volcengine:
+  tos:
+    endpoint: tos-cn-shanghai.volces.com
+    region: cn-shanghai
+    bucketName: ${QIMING_INTELLILEARN_TOS_BUCKET_NAME:qiming-intellilearn-prod}

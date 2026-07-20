@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+*.log
+/.idea
+
+# Local environment files may contain credentials.
+.env
+.env.*
+!.env.example
+!.env.production.example

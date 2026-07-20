@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.idea
+# Local environment files may contain credentials.
+.env
+.env.*
+!.env.example
+!.env.production.example

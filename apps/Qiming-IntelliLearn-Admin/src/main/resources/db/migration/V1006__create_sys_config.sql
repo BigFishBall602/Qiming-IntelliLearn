@@ -1,0 +1,6 @@
+-- 系统配置表：存储可动态调整的运行时配置
+CREATE TABLE IF NOT EXISTS sys_config (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '主键ID',
+    k VARCHAR(100) NOT NULL UNIQUE COMMENT '配置Key',
+    v VARCHAR(500) NOT NULL COMMENT '配置Value'
+) COMMENT='系统配置表';
